@@ -193,7 +193,7 @@ emakefun文档中心
   - [microbit主板介绍](https://microbit.org/zh-cn/get-started/features/overview/)
   - [makecode介绍](/zh-cn/microbit/makecode/MakeCode使用介绍.md)
   - [microbit micropython介绍](zh-cn/microbit/microbit_micropython/microbit_micropython.md)
-  - [io:bit](zh-cn/microbit/IObit/IObit.md)
+  - [io:bit](zh-cn/microbit/iobit/iobit.md)
   - [sensor:bit](zh-cn/microbit/sensorbit/sensorbit.md)
   - [motor:bit](zh-cn/microbit/motorbit/motorbit.md)
   - [mBit-Hub](zh-cn/microbit/mBit-Hub/mBit-Hub_zh-cn.md)
