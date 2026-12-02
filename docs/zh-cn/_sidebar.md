@@ -177,7 +177,7 @@ emakefun文档中心
     - [arduino_uno_r3](zh-cn/arduino_products/uno/arduino_uno_r3/arduino_uno_r3.md)
     - [ble-uno](zh-cn/arduino_products/uno/ble-uno/ble_uno.md)
     - [maker-uno](zh-cn/arduino_products/uno/maker-uno/maker_uno.md)
-    - [PH2.0传感器扩展板](zh-cn/arduino_products/uno/sensorkit/SensorKit.md)
+    - [PH2.0传感器扩展板](zh-cn/arduino_products/uno/sensor_board/sensro_board_zh-cn.md)
     - [motor_driver_board](zh-cn/arduino_products/uno/motor_driver_board/motor_driver_board.md)
     - [hummer-bot](zh-cn/arduino_products/uno/hummer-bot/hummer-bot.md)
     - [panther-tank](zh-cn/arduino_products/uno/panther_tank/panther_tank.md)
@@ -213,11 +213,12 @@ emakefun文档中心
   - [esp32-cam V2](zh-cn/esp32/ESP32_CAM/ESP32_CAM.md)
   - [物联板iot:bit](zh-cn/esp32/iotbit/iotbit.md)
   - [nl-esp32-s3-devkitc](zh-cn/esp32/nl-esp32-s3-devkitc/README_zh.md)
+  - [ESP32-S3扩展板](zh-cn/esp32/esp32-s3-expansion_board/esp32-s3-expansion_board.md)
   - [esp32s3-cam](zh-cn/esp32/esp32s3-cam/README_zh.md)
   - [scratch arcade](https://arcade.blockcode.fun/#/zh-cn/intro)
   - [AI-VOX3](/zh-cn/esp32/ai-vox3/ai-vox3_zh-cn.md)
   - [AI-VOX3扩展板](https://dcnmu33qx4fc.feishu.cn/docx/Cf49d141voj8JAxNyTJcW5zTned)
-  - [ESP32-S3 扩展板](zh-cn/esp32/esp32-s3-expansion_board/esp32-s3-expansion_board.md)
+
 
 - 树莓派
   
