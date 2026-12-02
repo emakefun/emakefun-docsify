@@ -1,10 +1,10 @@
-# PH2.0 拓展板和驱动板简介
+# PH2.0扩展板和驱动板简介
 
-## 一：PH2.0 Sensor Board拓展板
+## PH2.0 Sensor Board扩展板
 
-### 1.参数介绍
+### 参数介绍
 
-PH2.0 Sensor Board 是一套为 Arduino Uno R3主板设计的全部PH2.0防反接扩展板，旨在为您的项目提供可靠防反接传感器接口。
+PH2.0 Sensor Board 是一套转为为 Arduino Uno R3主板设计的全部PH2.0防反接扩展板，旨在为您的项目提供可靠防反接传感器接口。
 
 - PCB厚度：2mm
 - 产品尺寸：58.4 * 53.3mm（裸板长宽）
@@ -14,15 +14,15 @@ PH2.0 Sensor Board 是一套为 Arduino Uno R3主板设计的全部PH2.0防反�
 
 ![picture](picture/sensorkit.jpg)
 
-### 2. 引脚介绍
+### 引脚介绍
 
 该扩展板包含八个 3pin 接口、四个 4pin 接口、三个 5pin 接口、一个 6pin 接口，两个舵机接口，两个UART接口，一个NRF24L01+接口，三个I2C接口。
 
 ![picture2](picture/sensorkit2.jpg)
 
-## 二：PH2.0 Motor Sensor Board驱动板
+## PH2.0 Motor Sensor Board驱动扩展板
 
-### 1.参数介绍
+### 参数介绍
 
 PH2.0 Motor Sensor Board是在兼容PH2.0 Sensor Board扩展板的基础上增加了2路电机驱动，和2.54mm排针接口的驱动扩展板。
 
@@ -31,16 +31,17 @@ PH2.0 Motor Sensor Board是在兼容PH2.0 Sensor Board扩展板的基础上增�
 - 净        重：23g
 - 输出电压：5V
 - 引脚口类型：PH2.0 接口
+- 电机驱动：单路1A
 
 ![Motor ](picture/ph20MotorDriverSensorBoard.jpg)
 
-### 2.引脚介绍
+### 引脚介绍
 
 该驱动板包含八个 3pin 接口、四个 4pin 接口、三个 5pin 接口、一个 6pin 接口，二个电机接口，四个I2C接口，两个UART接口，一个NRF24L01+接口，16个IO口插针引脚。
 
 ![Motor 2](picture/ph20MotorDriverSensorBoard2.jpg)
 
-## 三：接口介绍
+## 接口介绍
 
 **两板共有接口：**
 
@@ -66,7 +67,7 @@ PH2.0 Motor Sensor Board是在兼容PH2.0 Sensor Board扩展板的基础上增�
 | I2C接口 | 3个（A5、A4） | 4个：2个4Pin + 2个插针（A5、A4） |
 | IO口插针引脚 | 无 | 16个 |
 
-## 四：参数对比
+## 参数对比
 
 | **产品名称**    | PH2.0 Sensor Board                    | PH2.0 Motor Sensor Board              |
 | ----------- | ------------------------------------- | ------------------------------------- |
@@ -79,36 +80,35 @@ PH2.0 Motor Sensor Board是在兼容PH2.0 Sensor Board扩展板的基础上增�
 | **IO排针引出**  | 无                                     | 16个                                   |
 | **工艺**      | 焊接贴片                                  | 焊接贴片                                  |
 
-### 1.相同之处
+### 相同之处
 
 ![1713968719225](./picture/compare.jpg)
 
-### 2.不同之处
+### 不同之处
 
-1. PH2.0 Sensor Board为简单款，既能适用于买家简单的玩法也能节约成本。
+- PH2.0 Sensor Board为简单款，既能适用于买家简单的玩法也能节约成本。
+- PH2.0 Motor Sensor Board为多功能款，在PH2.0 Sensor Board上增加：IO口排针引脚，I2C引脚，拨动开关，电源指示灯，两个单路1A电流电机接口。适用于连接更多不同传感器需求，同时需要电机驱动的场景。
 
-2. PH2.0 Motor Sensor Board为多功能款，在PH2.0 Sensor Board上增加：IO口排针引脚，I2C引脚，拨动开关，电源指示灯，两个单路1A电流电机接口。适用于连接更多不同传感器需求，同时需要电机驱动的场景。
+## 场景应用
 
-## 五：场景应用
+### PH2.0 Sensor Board经典使用场景
 
-### 1.PH2.0 Sensor Board经典使用场景 
+![111](./picture/sensor_board_with_jimu.jpg)
 
-![111](./picture/sensorkit_scene.jpg)
-
-### 2.PH2.0 Motor Sensor Board小车使用场景
+### PH2.0 Motor Sensor Board小车使用场景
 
 ![222](./picture/ph20MotorDriverSensorBoard_scene.jpg)
 
-### 3.PH2.0 Sensor Board 跳线帽使用
+### PH2.0 Sensor Board 跳线帽使用
 
-#### 1.当使用大于5V的电机时，跳线帽短接VIN
+#### 当使用大于5V的电机时，跳线帽短接VIN
 
-![1713968938017](./picture/driverMotor.png)
+![1713968938017](./picture/DriverMotor.jpg)
 
-#### 2.当使用电机5V时，跳线帽短接5V
+#### 当使用电机5V时，跳线帽短接5V
 
-![1713968975433](./picture/powerVin.png)
+![1713968975433](./picture/powerVin.jpg)
 
-#### 3.驱动扩展板与Arduino uno R3主板安装动态图
+#### 驱动扩展板与Arduino uno R3主板安装动态图
 
 ![O1C](picture/O1C.gif)
