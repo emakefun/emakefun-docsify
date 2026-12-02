@@ -206,6 +206,7 @@ emakefun文档中心
   - [esp32-devkit-32e](zh-cn/esp32/esp32_devkit_32e/esp32_devkit_32e.md)
   - [esp32-uno](zh-cn/esp32/esp32-uno/esp32-uno.md)
   - [esp32-iot-board](zh-cn/esp32/esp32_iot_board/esp32_iot_board.md)
+  - [esp32-iot-board 2.0](zh-cn/esp32/esp32_iot_board/esp32_iot_board_v2.0.md)
   - [maker-esp32-mini](zh-cn/esp32/maker-esp32-mini/maker-esp32-mini.md)
   - [maker-esp32](zh-cn/esp32/maker_esp32/maker_esp32.md)
   - [maker-esp32-pro](zh-cn/esp32/maker_esp32_pro/maker_esp32_pro.md)
