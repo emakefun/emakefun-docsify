@@ -10,13 +10,13 @@ LGT-Mini-Nano是一款基于LGT（国内唯一兼容Atemgea328P）LGT8F328P芯�
 
 ![原理图](picture/2.png)
 
-点击查看：[原理图](zh-cn/lgt-arduino/LGT-Mini-Nano/LGT-Mini-Nano_Schematic.pdf ':ignore :target=_blank')、[LGT8F328P芯片规格书](zh-cn/lgt_arduino/LGT-Mini-Nano/LGT-Mini-Nano_Datasheet（LGT8F328P）.pdf ':ignore :target=_blank')
+点击查看：[原理图](zh-cn/lgt-arduino/LGT-Mini-Nano/LGT-Mini-Nano_Schematic.pdf ':ignore :target=_blank')、[LGT8F328P芯片规格书](zh-cn/lgt-arduino/LGT-Mini-Nano/LGT-Mini-Nano_Datasheet（LGT8F328P）.pdf ':ignore :target=_blank')
 
 ## 尺寸图
 
 ![尺寸图](picture/3.png)
 
-点击下载：[2D文件](zh-cn/lgt-arduino/LGT-Mini-Nano/LGT-Mini-Nano_2D.zip ':ignore')、[3D文件](zh-cn/lgt_arduino/LGT-Mini-Nano/LGT-Mini-Nano_3D.zip ':ignore')
+点击下载：[2D文件](zh-cn/lgt-arduino/LGT-Mini-Nano/LGT-Mini-Nano_2D.zip ':ignore')、[3D文件](zh-cn/lgt-arduino/LGT-Mini-Nano/LGT-Mini-Nano_3D.zip ':ignore')
 
 ## 功能图
 
