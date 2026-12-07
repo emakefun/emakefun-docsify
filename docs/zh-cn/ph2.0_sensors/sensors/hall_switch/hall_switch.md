@@ -43,7 +43,7 @@
 
 ## Arduino示例程序
 
-<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_swtich.zip" download>下载示例程序</a>
+<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch.zip" download>下载示例程序</a>
 
 ```c++
 #define DIGITAL_PIN 7  // 霍尔信号引脚
