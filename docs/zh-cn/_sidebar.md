@@ -149,7 +149,7 @@ emakefun文档中心
     - [I2S-MEMS麦克风模块](zh-cn/ph2.0_sensors/smart_module/i2s_mems_mic/i2s_mems_mic.md)
     - [PDM麦克风模块](zh-cn/ph2.0_sensors/smart_module/pdm_mic/pdm_mic.md)
     - [指纹识别模块](/zh-cn/)
-    - [毫米波雷达模块](/zh-cn/)
+    - [MMR-24G毫米波雷达模块](/zh-cn/ph2.0_sensors/smart_module/mmr24g/mmr24g.md)
     - [GPS模块](/zh-cn/)
     - [AI语音助手](zh-cn/ph2.0_sensors/smart_module/ai_voice_assistant/ai_voice_assistant.md)
 
