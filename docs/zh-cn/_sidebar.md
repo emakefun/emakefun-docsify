@@ -210,6 +210,7 @@ emakefun文档中心
   - [maker-esp32-mini](zh-cn/esp32/maker-esp32-mini/maker-esp32-mini.md)
   - [maker-esp32](zh-cn/esp32/maker_esp32/maker_esp32.md)
   - [maker-esp32-pro](zh-cn/esp32/maker_esp32_pro/maker_esp32_pro.md)
+  - [maker-esp32-s3](zh-cn/esp32/maker-esp32-s3/maker-esp32-s3.md)
   - [esp32-cam V2](zh-cn/esp32/ESP32_CAM/ESP32_CAM.md)
   - [物联板iot:bit](zh-cn/esp32/iotbit/iotbit.md)
   - [nl-esp32-s3-devkitc](zh-cn/esp32/nl-esp32-s3-devkitc/README_zh.md)
