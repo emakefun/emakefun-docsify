@@ -1,7 +1,7 @@
 # RGB超声波传感器
 
-| RUS-04(黑色款)                             | RUS-04蓝色款                          |
-| :--------------------------------------- | :--------------------------------------- |
+| RUS-04(黑色款)                          | RUS-04蓝色款                            |
+| :-------------------------------------- | :-------------------------------------- |
 | ![RUS-04_Black](picture/rus_04_top.png) | ![RUS-04_Blue](picture/rus_04_blue.png) |
 
 ## 概述
@@ -51,11 +51,11 @@ Arduino需要控制探头的发光，需要专门的RGB库支持。
 示例接线表
 
 | RGB超声波传感器 | Arduino Uno R3主板 |
-| :-------- | :--------------- |
-| G         | G                |
-| V         | 5V               |
-| IO        | D6               |
-| RGB       | D5               |
+| :-------------- | :----------------- |
+| G               | G                  |
+| V               | 5V                 |
+| IO              | D6                 |
+| RGB             | D5                 |
 
 <a href="zh-cn/ph2.0_sensors/sensors/rus_04/RGBUltrasonicModule.zip" download>点击下载Arduino系列示例</a>
 
@@ -71,11 +71,11 @@ Arduino需要控制探头的发光，需要专门的RGB库支持。
 
 ## Mind+示例
 
-mind+ 软件arduino uno、esp32库为同一个，使用时，在用户库输入以下链接：<https://gitee.com/emakefun_midplus_lib/ultrasonic>
+mind+ 软件arduino uno、esp32库为同一个，使用时，在用户库输入以下链接：<https://gitee.com/emakefun_mindplus_lib/ultrasonic>
 
 <a href="https://mindplus.dfrobot.com.cn/extensions-user-libraries" target="_blank">点击查看导入方法</a>
 
-<a href="https://gitee.com/emakefun_midplus_lib/ultrasonic/releases/download/V0.0.1/mindplusExample.zip" download>点击下载Mind+案例</a>
+<a href="https://gitee.com/emakefun_mindplus_lib/ultrasonic/releases/download/V0.0.1/mindplusExample.zip" download>点击下载Mind+案例</a>
 
 ## MicroPython示例程序
 

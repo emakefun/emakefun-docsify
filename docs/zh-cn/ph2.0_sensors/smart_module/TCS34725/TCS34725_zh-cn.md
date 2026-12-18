@@ -16,22 +16,22 @@ TCS34725是一款低成本，高性价比的RGB全彩颜色识别传感器，传
 
 ## 模块参数
 
-* 工作电压：5V
-* 检测距离：3-10cm
-* 时钟频率：0-400KHZ
-* 接 口：PH2.0-4pin接口
-* 温度范围：-30℃ ~ +70℃
-* 通信方式:  IIC协议，地址0x29
-* 尺 寸： 38.4*22.4mm ，兼容乐高积木和M4螺丝固定孔
+- 工作电压：5V
+- 检测距离：3-10cm
+- 时钟频率：0-400KHZ
+- 接 口：PH2.0-4pin接口
+- 温度范围：-30℃ ~ +70℃
+- 通信方式: IIC协议，地址0x29
+- 尺 寸： 38.4*22.4mm ，兼容乐高积木和M4螺丝固定孔
 
 ## 引脚定义
 
-| 引脚名称 | 描述    |
-| ---- | -------     |
-| G    |  GND地线    |
-| V    | 5V电源引脚  |
-| SDA  | I2C数据引脚 |
-| SCL  | I2C时钟引脚 |
+| 引脚名称 | 描述        |
+| -------- | ----------- |
+| G        | GND地线     |
+| V        | 5V电源引脚  |
+| SDA      | I2C数据引脚 |
+| SCL      | I2C时钟引脚 |
 
 ## 机械尺寸
 
@@ -78,11 +78,11 @@ void loop() {
 
 mind+ 软件arduino、esp32库为同一个，使用时，在用户库输入以下链接：
 
-https://gitee.com/emakefun_midplus_lib/color-sensor
+https://gitee.com/emakefun_mindplus_lib/color-sensor
 
-[点击查看导入方法](https://mindplus.dfrobot.com.cn/extensions-user-libraries)
+[点击查看导入方法](https://mindplus.dfrobot.com.cn/extensions-user-libraries ":ignore")
 
-[点击下载Mind+案例](https://gitee.com/emakefun_midplus_lib/color-sensor/releases/download/V1.0.0/TCS34725-NLCS11%E9%A2%9C%E8%89%B2%E8%AF%86%E5%88%AB%E4%BC%A0%E6%84%9F%E5%99%A8Mind%20%E7%A4%BA%E4%BE%8B.zip)
+[点击下载Mind+案例](https://gitee.com/emakefun_mindplus_lib/color-sensor/releases/download/V1.0.0/TCS34725-NLCS11%E9%A2%9C%E8%89%B2%E8%AF%86%E5%88%AB%E4%BC%A0%E6%84%9F%E5%99%A8Mind%20%E7%A4%BA%E4%BE%8B.zip ":ignore")
 
 ## Micro:Bit示例程序
 
