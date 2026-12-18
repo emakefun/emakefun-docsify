@@ -14,12 +14,6 @@
 
 ![霍尔开关原理图](picture/hall_switch_sch.png)
 
-## 尺寸图
-
-![机械尺寸图](picture/hall_switch_size.png)
-
-<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch3d.zip" download>下载霍尔开关3D文件</a>
-
 ## 模块参数
 
 - 供电电压：3~5V
@@ -33,17 +27,23 @@
 | V        | 3~5V 电源输入                                            |
 | S        | 信号数字输出，无磁场时输出高电平，检测到磁场时输出低电平 |
 
+## 机械尺寸图
+
+![机械尺寸图](picture/hall_switch_size.png)
+
+<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch3d.zip" download>下载霍尔开关3D文件</a>
+
 ## Arduino Uno使用用例
 
 注意：模块 GND 必须与主控板 GND 共地；S 引脚接数字引脚 D7，通过 `digitalRead(7)` 读取磁场状态
 
-**接线端口可自行更改，只需注意编程时选择对应引脚，本教程时按照示例程序接口连接。**
+**接线端口可自行更改，只需注意编程时选择对应引脚，本教程是按照示例程序接口连接。**
 
 ![霍尔开关接线图](picture/hall_switch_connect.jpg)
 
 ## Arduino示例程序
 
-<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_swtich.zip" download>下载示例程序</a>
+<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch.zip" download>下载示例程序</a>
 
 ```c++
 #define DIGITAL_PIN 7  // 霍尔信号引脚
@@ -91,5 +91,3 @@ while True:
     print("HallSensor Digital Data:", digital_value)
     sleep(200)
 ```
-
-<a href="https://makecode.microbit.org/S65722-49364-86942-21338" target="_blank">动手试一试</a>
