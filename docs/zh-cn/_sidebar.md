@@ -61,7 +61,7 @@ emakefun文档中心
     - [气体传感器](/zh-cn/ph2.0_sensors/sensors/mq_gas_sensor/mq_gas_sensor.md)
     - [人体热释电传感器](/zh-cn/ph2.0_sensors/sensors/human_body_sensor/human_body_sensor.md)
     - [磁簧开关](zh-cn/ph2.0_sensors/sensors/magnetic_switch_sensor/magnetic_switch_sensor.md)
-    - [霍尔开关](zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch.md)
+    - [霍尔开关](zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch_zh-cn.md)
     - [灰度传感器](/zh-cn/ph2.0_sensors/sensors/grayscale_sensor/grayscale_sensor.md)
     - [震动传感器](/zh-cn/ph2.0_sensors/sensors/shock_sensor/shock_sensor.md)
     - [四向倾斜开关](/zh-cn/ph2.0_sensors/sensors/tilt_switch_sensor/tilt_switch_sensor_zh-cn.md)
