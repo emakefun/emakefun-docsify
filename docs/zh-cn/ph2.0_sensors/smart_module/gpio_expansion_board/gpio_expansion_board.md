@@ -2,7 +2,7 @@
 
 
 
-![实物图](picture/gpio_expansion_board.png)
+![实物图](picture/gpio_expansion_board.jpg)
 
 ## 概述
 
