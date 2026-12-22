@@ -1,10 +1,6 @@
 # 霍尔开关传感器
 
-## 实物图
-
-
-
-![霍尔开关实物图](picture/hall_switch.png)
+![霍尔开关传感器](picture/hall_switch.png)
 
 ## 概述
 
@@ -14,36 +10,36 @@
 
 ![霍尔开关原理图](picture/hall_switch_sch.png)
 
-## 尺寸图
-
-![机械尺寸图](picture/hall_switch_size.png)
-
-<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch3d.zip" download>下载霍尔开关3D文件</a>
+<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch_schematic.pdf" target="_blank">点击此处查看原理图</a>
 
 ## 模块参数
 
 - 供电电压：3~5V
 - 连接方式：PH2.0-3PIN防反接线
-- 模块尺寸：38.4x22.4mm
+- 模块尺寸：38.4 x 22.4 mm
 - 安装方式：M4螺钉兼容乐高插孔固定
 
 | 引脚名称 | 描述                                                     |
-| -------- | -------------------------------------------------------- |
+| :------- | :------------------------------------------------------- |
 | G        | GND                                                      |
-| V        | 3~5V 电源输入                                            |
+| V        | 3~5V电源输入                                             |
 | S        | 信号数字输出，无磁场时输出高电平，检测到磁场时输出低电平 |
 
-## Arduino Uno使用用例
+## 机械尺寸图
 
-注意：模块 GND 必须与主控板 GND 共地；S 引脚接数字引脚 D7，通过 `digitalRead(7)` 读取磁场状态
+![霍尔开关机械尺寸图](picture/hall_switch_size.png)
 
-**接线端口可自行更改，只需注意编程时选择对应引脚，本教程时按照示例程序接口连接。**
-
-![霍尔开关接线图](picture/hall_switch_connect.jpg)
+<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch3d.zip" download>点击下载2D和3D文件</a>
 
 ## Arduino示例程序
 
-<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_swtich.zip" download>下载示例程序</a>
+<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch_arduino_demo.zip" download>下载示例程序</a>
+
+注意：模块 GND 必须与主控板 GND 共地；S 引脚接数字引脚 D7，通过 `digitalRead(7)` 读取磁场状态。
+
+**接线端口可自行更改，只需注意编程时选择对应引脚，本教程是按照示例程序接口连接。**
+
+![霍尔开关接线图](picture/hall_switch_connect.jpg)
 
 ```c++
 #define DIGITAL_PIN 7  // 霍尔信号引脚
@@ -64,32 +60,14 @@ void loop() {
 
 ## MicroPython示例程序
 
-### ESP32 MicroPython示例程序
+### ESP32 MicroPython
 
-```python
-from machine import Pin
-import time
+<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch_esp32_micropython.zip" download>点击下载ESP32 MicroPython示例程序</a>
 
-DIGITAL_PIN = Pin(7, Pin.IN)  # 霍尔信号引脚
+### micro:bit MicroPython
 
-while True:
-    digital_value = DIGITAL_PIN.value()
-    print("HallSensor Digital Data:", digital_value)
-    time.sleep_ms(200)
-```
+<a href="zh-cn/ph2.0_sensors/sensors/hall_switch/hall_switch_microbit_micropython.zip" download>点击下载micro:bit MicroPython示例程序</a>
 
-### micro:bit MicroPython示例程序
+###micro:bit MakeCode示例程序
 
-```python
-from microbit import *
-
-DIGITAL_PIN = pin7  # 霍尔信号接P7
-digital_value = 0
-
-while True:
-    digital_value = DIGITAL_PIN.read_digital()
-    print("HallSensor Digital Data:", digital_value)
-    sleep(200)
-```
-
-<a href="https://makecode.microbit.org/S65722-49364-86942-21338" target="_blank">动手试一试</a>
+<a href="https://makecode.microbit.org/_YiMV02Ksuc73" target="_blank">动手试一试</a>
