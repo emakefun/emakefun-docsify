@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 640" width="780" height="640" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0.8 1 L 9 5 L 0.8 9 z" fill="#000000" stroke="#ffffff" stroke-width="0.8"/>
+    </marker>
+    <filter id="lineHalo" filterUnits="userSpaceOnUse" x="0" y="0" width="780" height="640">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="1" result="thick"/>
+      <feFlood flood-color="#ffffff" result="white"/>
+      <feComposite in="white" in2="thick" operator="in" result="halo"/>
+      <feMerge>
+        <feMergeNode in="halo"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .lane-init { fill: #f7f9fc; stroke: #e2e8f0; stroke-width: 1; }
+      .lane-loop { fill: #f5fbf7; stroke: #cfe8d8; stroke-width: 1; }
+      .box   { fill: #ffffff; stroke: #c7ced8; stroke-width: 1.5; }
+      .box-opt { fill: #ffffff; stroke: #9db8a8; stroke-width: 1.5; stroke-dasharray: 5 3; }
+      .proc  { fill: #eef4ff; stroke: #4c7dcc; stroke-width: 1.5; }
+      .io    { fill: #eaf7ef; stroke: #3f9d63; stroke-width: 1.5; }
+      .t-title { font-size: 17px; font-weight: 700; fill: #1f2733; }
+      .t-lane  { font-size: 14px; font-weight: 600; }
+      .t-body  { font-size: 14px; fill: #2b3442; }
+      .t-code  { font-size: 13px; fill: #3a4757; font-family: 'SFMono-Regular', Consolas, monospace; }
+      .t-note  { font-size: 12.5px; fill: #6b7787; }
+      .line { stroke: #000000; stroke-width: 1.6; fill: none; marker-end: url(#arrow); filter: url(#lineHalo); }
+      .dash { stroke: #000000; stroke-width: 1.4; fill: none; stroke-dasharray: 5 4; marker-end: url(#arrow); filter: url(#lineHalo); }
+    </style>
+  </defs>
+
+  <text x="390" y="30" text-anchor="middle" class="t-title">MMR-24G 使用流程</text>
+
+  <!-- 初始化泳道 y=48~228 -->
+  <rect x="40" y="48" width="700" height="180" rx="12" class="lane-init"/>
+  <text x="60" y="72" class="t-lane" fill="#4c7dcc">初始化（上电后一次）</text>
+
+  <rect x="100" y="88" width="220" height="48" rx="8" class="proc"/>
+  <text x="210" y="108" text-anchor="middle" class="t-body">使能雷达</text>
+  <text x="210" y="126" text-anchor="middle" class="t-code">写 0x19 = 1</text>
+
+  <rect x="380" y="88" width="280" height="48" rx="8" class="proc"/>
+  <text x="520" y="108" text-anchor="middle" class="t-body">设置需要的参数（可选）</text>
+  <text x="520" y="126" text-anchor="middle" class="t-code">写 desired_*，不写则用默认值</text>
+
+  <line x1="320" y1="112" x2="378" y2="112" class="line"/>
+
+  <rect x="100" y="156" width="560" height="56" rx="8" class="box"/>
+  <text x="120" y="178" class="t-body">模块内部等待约 10 秒稳定，期间主机可正常读写寄存器</text>
+  <text x="120" y="198" class="t-note">主机无需阻塞等待；约 10 秒后才会输出检测结果</text>
+
+  <line x1="520" y1="136" x2="520" y2="154" class="line"/>
+
+  <!-- 初始化到循环：竖线与文字分离，避免压字 -->
+  <line x1="225" y1="212" x2="225" y2="290" class="line"/>
+  <text x="240" y="262" class="t-note">初始化完成</text>
+
+  <!-- 循环泳道 y=250~610 -->
+  <rect x="40" y="250" width="700" height="360" rx="12" class="lane-loop"/>
+  <text x="60" y="274" class="t-lane" fill="#3f9d63">主循环（反复执行）</text>
+
+  <rect x="100" y="292" width="270" height="84" rx="8" class="proc"/>
+  <text x="235" y="318" text-anchor="middle" class="t-body">刷新检测快照</text>
+  <text x="235" y="344" text-anchor="middle" class="t-code">写 refresh_detection_info(0x3A)</text>
+
+  <rect x="410" y="292" width="290" height="84" rx="8" class="io"/>
+  <text x="555" y="312" text-anchor="middle" class="t-body">读取快照字段</text>
+  <text x="555" y="336" text-anchor="middle" class="t-code">detected / status / range_mm</text>
+  <text x="555" y="358" text-anchor="middle" class="t-code">range_confidence</text>
+
+  <line x1="370" y1="334" x2="408" y2="334" class="line"/>
+
+  <rect x="100" y="396" width="600" height="56" rx="8" class="box"/>
+  <text x="400" y="418" text-anchor="middle" class="t-body">根据 detected / status 判断是否有目标及运动 / 呼吸状态</text>
+  <text x="400" y="438" text-anchor="middle" class="t-note">一次刷新后可连续读取全部字段，读到的是同一份快照</text>
+
+  <line x1="555" y1="376" x2="555" y2="394" class="line"/>
+
+  <rect x="100" y="472" width="270" height="64" rx="8" class="box-opt"/>
+  <text x="235" y="496" text-anchor="middle" class="t-body">刷新光敏快照（可选）</text>
+  <text x="235" y="518" text-anchor="middle" class="t-code">写 refresh_light_sensor_value(0x46)</text>
+
+  <rect x="410" y="472" width="290" height="64" rx="8" class="io"/>
+  <text x="555" y="496" text-anchor="middle" class="t-body">读取光照 ADC 值（越大越亮）</text>
+  <text x="555" y="518" text-anchor="middle" class="t-code">light_sensor_value (0x48 ~ 0x49)</text>
+
+  <line x1="235" y1="452" x2="235" y2="470" class="line"/>
+  <line x1="370" y1="504" x2="408" y2="504" class="line"/>
+
+  <rect x="330" y="556" width="140" height="44" rx="8" class="proc"/>
+  <text x="400" y="583" text-anchor="middle" class="t-code">delay(100 ms)</text>
+
+  <path d="M 555 536 L 555 578 L 472 578" class="line"/>
+
+  <!-- 回环箭头：左侧留出通道，不贴泳道边；文字置于横线上方 -->
+  <path d="M 330 578 L 70 578 L 70 334 L 98 334" class="dash"/>
+  <text x="180" y="570" class="t-note">下一轮</text>
+</svg>
