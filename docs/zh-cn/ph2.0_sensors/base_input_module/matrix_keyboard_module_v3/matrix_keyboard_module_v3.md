@@ -24,12 +24,12 @@
 
 - 安装方式：M4螺钉兼容乐高插孔固定
 
-| 引脚名称 | 描述       |
-| :------ | :--------- |
-| G       | GND地线     |
-| V       | 电源引脚    |
-| SDA     | I2C数据引脚 |
-| SCL     | I2C时钟引脚 |
+| 引脚名称 | 描述        |
+| :------- | :---------- |
+| G        | GND地线     |
+| V        | 电源引脚    |
+| SDA      | I2C数据引脚 |
+| SCL      | I2C时钟引脚 |
 
 ## 机械尺寸图
 
@@ -75,11 +75,11 @@
 
 ## Mind+示例程序
 
-mind+ 软件arduino uno、esp32库为同一个，使用时，在用户库输入以下链接：<https://gitee.com/emakefun_midplus_lib/matrix_keyboard_v3>
+mind+ 软件arduino uno、esp32库为同一个，使用时，在用户库输入以下链接：<https://gitee.com/emakefun_mindplus_lib/matrix_keyboard_v3>
 
-[点击查看导入方法](https://mindplus.dfrobot.com.cn/extensions-user-libraries)
+[点击查看导入方法](https://mindplus.dfrobot.com.cn/extensions-user-libraries ":ignore")
 
-[点击下载Mind+案例](https://gitee.com/emakefun_midplus_lib/matrix_keyboard_v3/releases/download/v0.0.1/mindplusExample.zip)
+[点击下载Mind+案例](https://gitee.com/emakefun_mindplus_lib/matrix_keyboard_v3/releases/download/v0.0.1/mindplusExample.zip ":ignore")
 
 ## micro:bit MakeCode示例程序
 
