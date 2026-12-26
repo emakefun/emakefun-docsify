@@ -1,8 +1,8 @@
 # ADC/I2C/IO/PWM 四合一口扩展板
 
-## 模块实物图
 
-![实物图](picture/gpio_expansion_board.png)
+
+![实物图](picture/gpio_expansion_board.jpg)
 
 ## 概述
 
@@ -13,7 +13,8 @@
 | 扩展引脚类型 | 数量 |
 | --- | --- |
 | I2C | 4 |
-| GPIO | 8 |
+| GPIO、ADC | 8（E0~E7） |
+| PWM | 2（E1~E2） |
 
 ### GPIO引脚对应的功能
 
@@ -35,7 +36,7 @@
 | ADC输入 | 可把引脚配置为ADC模式，然后读取引脚的ADC值，精度10位，ADC值范围为0 ~ 1023 |
 | 数字电平输入 | 可把引脚配置为默认上拉、下拉或者浮空输入，然后读取引脚高低电平值输入 |
 | 数字电平输出 | 可把引脚配置为高低电平输出模式，然后使引脚输出高电平或者低电平 |
-| PWM输出 | 可配置扩展板的PWM输出频率（1 ~ 10000Hz），然后把引脚为PWM输出模式，再配置引脚PWM输出的占空比(12位精度：0 ~ 4095)，然后使引脚输出PWM，可用于驱动**舵机** |
+| PWM输出 | 可配置扩展板的PWM输出频率（1 ~ 10000Hz），然后把引脚为PWM输出模式，再配置引脚PWM输出的占空比(12位精度：0 ~ 4095)，然后使引脚输出PWM，可用于驱动**舵机**，仅E1-E2支持。 |
 
 ## 模块参数
 
@@ -46,9 +47,36 @@
 | SDA      | I2C数据引脚  |
 | SCL      | I2C时钟引脚  |
 
+##  模块尺寸
+
+![gpio_expansion_board_sch](./picture/gpio_expansion_board_sch.jpg)
+
+<a href="zh-cn/ph2.0_sensors/smart_module/gpio_expansion_board/I2C-IOEX8_3d.zip" download>下载模块2D和3D设计文件</a>  
+
+## 模块寄存器说明
+
+- 0x01~0x07： 为E0~E7通道的模式寄存器，详细如下：
+
+| 命令 | 模式         | 功能描述                                                     |
+| ---- | ------------ | ------------------------------------------------------------ |
+| 0x01 | 输入上拉     | MCU内置上拉电阻使能                                          |
+| 0x02 | 输入下拉     | MCU内置下拉电阻使能                                          |
+| 0x04 | 浮空输入模式 | 浮空输入                                                     |
+| 0x08 | 输出模式     | 可把引脚配置为高低电平输出模式，然后使引脚输出高电平或者低电平 |
+| 0x10 | ADC模式      | 可把引脚配置为ADC模式，然后读取引脚的ADC值，精度10位，ADC值范围为0 ~ 1023 |
+| 0x20 | PWM输出模式  | 可配置扩展板的PWM输出频率（1 ~ 10000Hz），然后把引脚为PWM输出模式，再配置引脚PWM输出的占空比(12位精度：0 ~ 4095)，然后使引脚输出PWM，可用于驱动**舵机**，仅E1-E2支持 |
+
+- 0x10 ~ 0x17：读取E0~E7 通道的ADC原始数据
+- 0x20 ~ 0x27：读取E0~E7 通道的输入电压，单位是mv
+- 0x30 ~ 0x37：读取E0~E7 通道的输入电压与输出电压的比,输入电压/输出电压(0~100)
+- 0x40 ~ 0x47：读取E0~E7 通道或者设置A0-A7的数字输入输出值
+- 0x51 ~ 0x52：设置E1~E2 的PWM占空比
+- 0x61 ~ 0x62：设置E1~E2 的PWM的频率
+
 ### Arduino 库和示例程序
 
-[下载Arduino库](https://github.com/emakefun-arduino-library/emakefun_gpio_expansion_board/archive/refs/tags/release.zip)，包含Arduino库文件和[示例程序](https://github.com/emakefun-arduino-library/emakefun_gpio_expansion_board#%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F)
+<a href="zh-cn/ph2.0_sensors/smart_module/gpio_expansion_board/emakefun_gpio_expansion_board_arduino.zip" download>Arduino库和示例程序</a></br>
+[下载github上的Arduino库](https://github.com/emakefun-arduino-library/emakefun_gpio_expansion_board/archive/refs/tags/release.zip)，包含Arduino库文件和[示例程序](https://github.com/emakefun-arduino-library/emakefun_gpio_expansion_board#%E7%A4%BA%E4%BE%8B%E7%A8%8B%E5%BA%8F)
 
 ### MicroBit库和示例程序
 
@@ -65,8 +93,6 @@ https://github.com/emakefun-makecode-extensions/emakefun_io_extension_board
 <a href="zh-cn/ph2.0_sensors/smart_module/gpio_expansion_board/io_expansion_board_i2c_esp32_micropython.zip" download>库和示例程序</a>
 
 ### Mixly图形化库
-
-![Mixly示例程序](picture/gpio_expansion_board_mixly.png)
 
 ![Mixly示例程序](picture/gpio_expansion_board_mixly.png)
 
